@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mudasirhussain72.github.io/frontshelf-connector-test/sitemap.xml
