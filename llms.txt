@@ -1,0 +1,8 @@
+# Connector Test
+
+> A test site Frontshelf uses to check its Search Console and GitHub connectors.
+
+## Pages
+
+- [Frontshelf connector test site](https://mudasirhussain72.github.io/frontshelf-connector-test/): A test site Frontshelf uses to check its Search Console and GitHub connectors.
+- [Pricing · Frontshelf connector test site](https://mudasirhussain72.github.io/frontshelf-connector-test/pricing.html): Pricing for the Frontshelf connector test site.
